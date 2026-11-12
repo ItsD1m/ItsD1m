@@ -1,6 +1,6 @@
 # Hey there, I'm Dimos! 👨‍💻
 
-19y/o developer & math student, passionate about data, algorithms, and creating cool stuff.
+20y/o developer & math student, passionate about data, algorithms, and creating cool stuff.
 
 * 🔭 **Building:** Data visualizations & quantitative tools
 * 📈 **Exploring:** Financial markets & algorithmic trading 
