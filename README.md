@@ -29,8 +29,10 @@ and walk-forward. Every variant I try is logged — one study carries 3,816 of t
 ### Other work
 
 Live execution and risk tooling on the Interactive Brokers and Tastytrade APIs ·
-a layered SQL warehouse for the Athens Exchange (raw → stage → DW → mart, with
-data-quality tests and Power BI/DAX) · satellite nowcasting of Cushing crude storage
+a SQL + Power BI
+analytics stack for the Athens Exchange (25 securities, 936 trading days, 23k price
+rows; integrity constraints enforced in the schema, star-schema export, 18 DAX
+measures) · satellite nowcasting of Cushing crude storage
 from Sentinel-2 imagery (430 tanks, 94 MMbbl, paired t = 25) · reproducible
 public-data analysis on Eurostat and ELSTAT — an EU financial-stress map, salary
 versus work-life balance across Europe (r = 0.37), Greek housing cost burden by
